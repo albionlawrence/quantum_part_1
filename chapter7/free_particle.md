@@ -17,7 +17,7 @@ The solutions to the time-*independent* Schrodinger equation are clearly
 ```
 which has energy $E = \frac{{\vec p}^2}{2m}$. In this case the energy eigenstates are not quite in the Hilbert space. But we will ignore this complication. 
 
-We can treat the time-dependent equation as an initial value problem. At time $t = t_0$, we rpescribe a wavefunction $\psi({\vec x}, t_0)$. This can be expressed in a Fourier integral:
+We can treat the time-dependent equation as an initial value problem. At time $t = t_0$, we prescribe a wavefunction $\psi({\vec x}, t_0)$. This can be expressed in a Fourier integral:
 ```{math}
 \psi(x,t_0) = \int \frac{d^d p}{(2\pi \hbar)^{d/2}} e^{ i {\vec p}\cdot{\vec x}/\hbar} 
 {\tilde \psi}({\vec p})
@@ -40,7 +40,7 @@ An equivalent strategy is to start with the formula
 & \equiv \int d^d y G_0(x,t; y,t_0) \psi(y,t_0)
 \end{align}
 ```
-where $G_0(x,t;ymt_0) = \bra{x} U(t,t_0) \ket{y}$ and $U(t,t_0) = e^{-i H (t-t_0)/\hbar}$. $G_0$ is called the *propagator* or Green function. With some work you can show that
+where $G_0(x,t;y,t_0) = \bra{x} U(t,t_0) \ket{y}$ and $U(t,t_0) = e^{-i H (t-t_0)/\hbar}$. $G_0$ is called the *propagator* or Green function. With some work you can show that
 ```{math}
 - \frac{\hbar^2}{2m} {\vec\nabla}^2 G_0 = i \hbar \frac{\del}{\del t} G_0\ ,
 ```
@@ -59,7 +59,7 @@ G_0(x,t;y,t_0) & = \int d^d p \int d^d p' \brket{x}{p} \bra{p} U(t,t_0) \ket{p'}
 & = \int \frac{d^d p}{(2\pi \hbar)^d} e^{i {\vec p}\cdot({\vec x} - {\vec y})/\hbar - i \frac{{\vec p}^2}{2m\hbar} t}
 \end{align}
 ```
-Now this is a Gaussian integral. The argument is pure imaginart, but if we let $t \to t - i\eps$, then the integrand will die off exponentially as $\sim e^{-\eps p^2 t/(2m\hbar)}$ for large $p^2$. We can then use the standard formulae for Gaussian integrals
+Now this is a Gaussian integral. The argument is pure imaginary, but if we let $t \to t - i\eps$, then the integrand will die off exponentially as $\sim e^{-\eps p^2 t/(2m\hbar)}$ for large $p^2$. We can then use the standard formulae for Gaussian integrals
 ```{math}
 \int_{-\infty}^{\infty} d q e^{-a q^2} = \sqrt{\frac{\pi}{a}}
 ```
